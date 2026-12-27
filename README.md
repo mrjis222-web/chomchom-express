@@ -27,7 +27,8 @@ Framework Preset: **Other**, build command খালি → **Deploy**।
 কেন্দ্র বা এলাকা বদলাতে `game.js` এর `LAT`, `LON`, `R` পরিবর্তন করুন।
 
 ## আসল satellite ছবি
-1. console.cloud.google.com এ project বানান, billing চালু করুন, **Map Tiles API** enable করুন।
+1. console.cloud.google.com এ project বানান, billing চা
+লু করুন, **Map Tiles API** enable করুন।
 2. API key বানিয়ে `config.js` এর `GOOGLE_KEY` তে বসান।
 3. Key browser এ দেখা যায়, তাই **HTTP referrer restriction** দিন (localhost ও আপনার vercel domain) এবং quota limit দিন।
 4. Public করার আগে Google Maps Platform এর terms ও pricing দেখে নিন।
